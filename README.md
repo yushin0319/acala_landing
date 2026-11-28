@@ -7,32 +7,11 @@
 ## スタック
 
 - HTML / CSS / JavaScript（Vanilla、ビルドステップなし）
-- jQuery 3.7.1（CDN: code.jquery.com、SRI 付き）
-- Slick Carousel 1.8.1（CDN: jsDelivr、CSS + JS、SRI 付き）
-
-## 構成
-
-```
-index.html        ページ本体
-css/styles.css    スタイル
-js/script.js      Slick 初期化ほか
-images/           001–012.jpg/png / logo.png / main.png / title.png
-```
-
-## ページ構成
-
-| セクション | 見出し | 内容 |
-|-----------|--------|------|
-| `header` | （ロゴのみ） | `position: sticky` の固定ヘッダー。ナビゲーションリンクは無い |
-| `.background` | — | メインビジュアル。`#mv` に CSS `@keyframes fade`（1.2s）でフェードイン、`#title` を重ねる |
-| `.about` | CONCEPT | フィールドのコンセプト紹介 |
-| `.gallery` | GALLERY | Slick スライダーによる写真ギャラリー（9 枚、`slidesToShow: 3` / centerMode / variableWidth / autoplay） |
-| `.contact` | ご連絡はこちら | お問い合わせフォーム（氏名 / メールアドレス / お問い合わせ内容） |
+- jQuery / Slick Carousel（CDN から読み込み、SRI 付き）
 
 ## 既知の制約
 
 - **お問い合わせフォームは動作しない**。`<form>` 要素が無く `action` も未設定で、`<input type="submit">` を押しても送信先が無い。表示のみのモックアップ
-- `js/script.js` の `DOMContentLoaded` ハンドラは `header img`（ロゴ）の `opacity` を 1 にしているが、CSS 側で既に `header { opacity: 1 }` が効いており実質 no-op。メインビジュアルのフェードインは CSS アニメーション側で行っている
 
 ## 開発
 
